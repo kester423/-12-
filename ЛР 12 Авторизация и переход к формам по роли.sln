@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37206.5
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ЛР 12 Авторизация и переход к формам по роли", "ЛР 12 Авторизация и переход к формам по роли\ЛР 12 Авторизация и переход к формам по роли.csproj", "{4DB271A3-B898-43AA-AEF5-AF9BB9227031}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DB271A3-B898-43AA-AEF5-AF9BB9227031}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DB271A3-B898-43AA-AEF5-AF9BB9227031}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DB271A3-B898-43AA-AEF5-AF9BB9227031}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DB271A3-B898-43AA-AEF5-AF9BB9227031}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {73D8E2AF-5CFD-4750-B741-D86C795D09A8}
+	EndGlobalSection
+EndGlobal
